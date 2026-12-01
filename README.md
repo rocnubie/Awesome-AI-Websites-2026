@@ -77,6 +77,7 @@ These tools run **100% in your browser**. Files never leave your device — no u
 
 - [**Wordcast — Free Text to Speech**](https://wordcast.app) — Free **text-to-speech** for articles, PDFs, Word docs, and URLs. Uses your device's built-in voices. No signup, no upload, no character limit.
 - [**EarScribe — Audio to Text**](https://earscribe.app) — Private **audio transcription** in your browser. Audio-to-text with timestamps and **SRT / VTT subtitles** in 99 languages.
+- [**TranscriptGrid**](https://transcriptgrid.com) — Transcribe video to text locally in your browser with Whisper WebAssembly. 100% free and private — files never leave your device.
 - [**Free Video to Audio Converter**](https://videotoaudioconverter.org) — Convert **MP4, MOV, MKV, WebM** to **MP3, WAV, AAC, M4A, FLAC, OGG** inside your browser. No upload, no signup, no daily cap.
 
 ## Writing & Citation Tools
