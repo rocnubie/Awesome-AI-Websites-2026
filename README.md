@@ -16,6 +16,7 @@ If this list helps you, please **star the repo** so more people can find it.
 - [AI Prompt Libraries](#ai-prompt-libraries)
 - [Browser-Native Audio & Video Tools (No Upload)](#browser-native-audio--video-tools-no-upload)
 - [Writing & Citation Tools](#writing--citation-tools)
+- [AI Website & App Builders](#ai-website--app-builders)
 - [All-in-One AI Studios](#all-in-one-ai-studios)
 - [Localized AI (FR / EU)](#localized-ai-fr--eu)
 - [Contributing](#contributing)
@@ -83,6 +84,12 @@ These tools run **100% in your browser**. Files never leave your device — no u
 
 - [**Free MLA Citation Generator**](https://mlacitationgenerator.online) — Free **MLA 9th edition citation generator**. Accurate Works Cited entries and in-text citations for websites, books, journals, and more.
 
+## AI Website & App Builders
+
+Free-to-start **AI website builders** and **AI app builders** that generate and host live web apps from a prompt — CRMs, client portals, booking pages, and internal tools.
+
+- [**Taskade Genesis**](https://www.taskade.com) — **AI website and app builder** that turns one prompt into a hosted web app (CRM, client portal, invoices, booking) with Taskade EVE agents, automations, custom domains, and client sign-in in one workspace.
+
 ## All-in-One AI Studios
 
 End-to-end creative studios that combine image, video, music, and chat models in a single workspace.
@@ -110,7 +117,7 @@ The AI tooling space moves fast and most "top AI tools" lists are either out of 
 
 ## Keywords
 
-`ai websites` · `ai tools` · `free ai tools` · `ai image generator` · `ai photo editor` · `ai video generator` · `text to video ai` · `image to video ai` · `image to image ai` · `ai face swap` · `deepfake generator` · `ai chat` · `llama chat` · `qwen chat` · `gemma chat` · `deepseek chat` · `ai music generator` · `text to speech` · `audio transcription` · `mla citation generator` · `flux ai` · `nano banana` · `seedance` · `sora 2` · `z-image`
+`ai websites` · `ai tools` · `free ai tools` · `ai website builder` · `ai app builder` · `ai image generator` · `ai photo editor` · `ai video generator` · `text to video ai` · `image to video ai` · `image to image ai` · `ai face swap` · `deepfake generator` · `ai chat` · `llama chat` · `qwen chat` · `gemma chat` · `deepseek chat` · `ai music generator` · `text to speech` · `audio transcription` · `mla citation generator` · `flux ai` · `nano banana` · `seedance` · `sora 2` · `z-image`
 
 ## Contributing
 
