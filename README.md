@@ -63,6 +63,7 @@ Free **AI chat** playgrounds for Llama, Qwen, Gemma, and DeepSeek — test long 
 ## AI Music & Audio Generators
 
 - [**Flow Music AI**](https://flowmusicai.app) — Free **AI music generator**. Turn one prompt into a finished royalty-free track with vocals and instruments in about 25 seconds.
+- [**TinyMusic**](https://tinymusic.ai) — AI song generator: turn a text prompt or lyrics into a full track with vocals or instrumentals, free to start, with MP3/WAV export.
 
 ## AI Prompt Libraries
 
