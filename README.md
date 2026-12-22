@@ -60,6 +60,8 @@ Free **AI chat** playgrounds for Llama, Qwen, Gemma, and DeepSeek — test long 
 - [**Gemma AI**](https://gemmaai.online) — Free **Google Gemma** AI chat. Talk to Gemma 4 26B and 31B for natural conversation and advanced reasoning.
 - [**DeepSeek FR**](https://deepseekfr.org) — Independent **DeepSeek V4** playground in French. Pro & Flash, 1M-token context, reasoning, code, API, long documents.
 
+- [**Seb AI**](https://sebaioffical.lovable.app) — AI provider with tools/reasoning. Free models: S1Mini, S1, S1Pro, S2, Coder, S3. Premium: S4, S4.1.
+
 ## AI Music & Audio Generators
 
 - [**Flow Music AI**](https://flowmusicai.app) — Free **AI music generator**. Turn one prompt into a finished royalty-free track with vocals and instruments in about 25 seconds.
